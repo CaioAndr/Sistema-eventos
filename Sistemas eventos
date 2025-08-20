@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class SistemaEventos {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // Eventos
+        String[] eventos = {"Festa de Aniversário - Rua das Flores, 123", 
+                            "Campeonato de Futebol - Estádio Municipal"};
+
+        System.out.println("Eventos disponíveis:");
+        for (int i = 0; i < eventos.length; i++) {
+            System.out.println((i + 1) + " - " + eventos[i]);
+        }
+
+        // Confirmar presença
+        System.out.println("Escolha o número do evento para participar:");
+        int escolha = sc.nextInt();
+
+        if (escolha >= 1 && escolha <= eventos.length) {
+            System.out.println("Você vai participar de: " + eventos[escolha - 1]);
+        } else {
+            System.out.println("Número inválido!");
+        }
+
+        sc.close();
+    }
+}
